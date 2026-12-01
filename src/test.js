@@ -16,3 +16,8 @@ function CWE_628() { // TOO_MANY_ARGS
   const sum = add(1, 2, 3);
   console.log(sum);
 }
+
+function foo () {
+  const a = 3;
+  a = 324;
+}
